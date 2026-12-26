@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://example.invalid/kids-story-studio/schemas/character_bible.schema.json",
+  "$id": "https://github.com/NEXTBIGTHING76/kids-story-studio/blob/main/schemas/character_bible.schema.json",
   "title": "Kids Story Studio character visual DNA",
   "type": "object",
   "additionalProperties": false,

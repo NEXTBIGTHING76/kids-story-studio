@@ -98,7 +98,7 @@ def main(argv: list[str] | None = None) -> int:
         for error in errors:
             print(f"- {error}", file=sys.stderr)
         return 1
-    print(f"Continuity check passed ({len(check_paths(paths, characters))} errors).")
+    print("Continuity check passed.")
     return 0
 
 
