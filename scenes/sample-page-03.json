@@ -1,0 +1,11 @@
+{
+  "scene_id": "moonlit-meadow-03",
+  "title": "A gentle goodnight",
+  "page_number": 3,
+  "characters": ["milo-fox", "pippa-owl"],
+  "setting": "A dry grassy hollow beside the meadow path, with the first evening star visible above the horizon.",
+  "visual_anchors": ["rust-orange fur", "cream muzzle", "teal scarf", "cream-tipped tail", "lavender-gray feathers", "pale heart-shaped face", "round plum spectacles", "coral satchel"],
+  "prompt": "Warm storybook watercolor, soft pencil outlines, rounded silhouettes, gentle moonlit colors, no photorealism. In a dry grassy hollow beside the path, Milo, a small childlike fox with rust-orange fur, a cream muzzle, a teal scarf, and a cream-tipped tail, sits peacefully beside Pippa, a small round owl with lavender-gray feathers, a pale heart-shaped face, round plum spectacles, and a coral satchel. They look up at the real first evening star and share a quiet goodnight. Match the earlier page scale and outfits, keep the mood reassuring, and reserve uncluttered lower space for later text. No lettering.",
+  "negative_prompt": "blue fur, red cape, black scarf, pointed ears, blue feathers, gold spectacles, green satchel, long pointed beak, sleeping outdoors in danger, photorealism, text, watermark",
+  "page_format": "A4"
+}

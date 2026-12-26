@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "cast_id": "moonlit-meadow",
+  "visual_style": "Warm, storybook watercolor with soft pencil outlines, rounded silhouettes, gentle moonlit colors, simple readable shapes, and no photorealism.",
+  "characters": [
+    {
+      "id": "milo-fox",
+      "name": "Milo",
+      "species": "fox",
+      "silhouette": "small childlike fox with a rounded head, compact body, and a large fluffy tail",
+      "face": "large dark-brown oval eyes, small triangular charcoal nose, and a cream muzzle",
+      "locked_traits": [
+        "rust-orange fur",
+        "cream muzzle",
+        "cream-tipped tail",
+        "small rounded fox ears"
+      ],
+      "palette": {
+        "fur": "rust orange #C96F42",
+        "muzzle_and_tail_tip": "warm cream #F4E6C8",
+        "eyes": "dark brown #49352D",
+        "scarf": "teal #4D9B96"
+      },
+      "default_outfit": {
+        "garment": "short knitted scarf",
+        "color": "teal #4D9B96",
+        "details": "one loose end with two short fringe stitches; no other clothing"
+      },
+      "anchor_keywords": [
+        "rust-orange fur",
+        "cream muzzle",
+        "teal scarf",
+        "cream-tipped tail"
+      ],
+      "banned_drift_terms": [
+        "blue fur",
+        "red cape",
+        "black scarf",
+        "pointed ears"
+      ]
+    },
+    {
+      "id": "pippa-owl",
+      "name": "Pippa",
+      "species": "owl",
+      "silhouette": "small round-bodied young owl with a broad head, short wings, and two feather tufts",
+      "face": "large amber eyes behind round spectacles, tiny slate beak, and pale face disks",
+      "locked_traits": [
+        "lavender-gray feathers",
+        "pale heart-shaped face",
+        "large amber eyes",
+        "round plum spectacles"
+      ],
+      "palette": {
+        "feathers": "lavender gray #9690AE",
+        "face_and_belly": "pale ivory #F3EACF",
+        "eyes": "amber #D99A3C",
+        "spectacles": "plum #76516F",
+        "satchel": "coral #E88470"
+      },
+      "default_outfit": {
+        "garment": "small cross-body satchel",
+        "color": "coral #E88470",
+        "details": "one flap and a narrow strap; spectacles are a locked accessory; no other clothing"
+      },
+      "anchor_keywords": [
+        "lavender-gray feathers",
+        "pale heart-shaped face",
+        "round plum spectacles",
+        "coral satchel"
+      ],
+      "banned_drift_terms": [
+        "blue feathers",
+        "gold spectacles",
+        "green satchel",
+        "long pointed beak"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "scene_id": "moonlit-meadow-02",
+  "title": "Following the reflection",
+  "page_number": 2,
+  "characters": ["milo-fox", "pippa-owl"],
+  "setting": "The same safe meadow path a few steps beyond the shallow puddle, under a softly darkening sky.",
+  "visual_anchors": ["rust-orange fur", "cream muzzle", "teal scarf", "cream-tipped tail", "lavender-gray feathers", "pale heart-shaped face", "round plum spectacles", "coral satchel"],
+  "prompt": "Warm storybook watercolor, soft pencil outlines, rounded silhouettes, gentle moonlit colors, no photorealism. On the same dry meadow path, Milo, a small childlike fox with rust-orange fur, a cream muzzle, a teal scarf, and a cream-tipped tail, points gently toward a fading puddle reflection without stepping into the water. Pippa, a small round owl with lavender-gray feathers, a pale heart-shaped face, round plum spectacles, and a coral satchel, follows the line of his gaze toward the first evening star. Keep both friends calm and together, preserve their proportions and outfits, and leave clean open space at the top for later text. No lettering.",
+  "negative_prompt": "blue fur, red cape, black scarf, pointed ears, blue feathers, gold spectacles, green satchel, long pointed beak, character separation, deep water, photorealism, text, watermark",
+  "page_format": "A4"
+}

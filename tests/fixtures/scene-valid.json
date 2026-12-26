@@ -1,0 +1,11 @@
+{
+  "scene_id": "fixture-valid",
+  "title": "Friends watch the evening sky",
+  "page_number": 1,
+  "characters": ["milo-fox", "pippa-owl"],
+  "setting": "A quiet, dry meadow path at dusk.",
+  "visual_anchors": ["rust-orange fur", "cream muzzle", "teal scarf", "cream-tipped tail", "lavender-gray feathers", "pale heart-shaped face", "round plum spectacles", "coral satchel"],
+  "prompt": "Warm storybook watercolor. Milo has rust-orange fur, a cream muzzle, a teal scarf, and a cream-tipped tail. Pippa has lavender-gray feathers, a pale heart-shaped face, round plum spectacles, and a coral satchel. They stand together on a dry path beneath the evening sky.",
+  "negative_prompt": "no text or watermark",
+  "page_format": "A4"
+}

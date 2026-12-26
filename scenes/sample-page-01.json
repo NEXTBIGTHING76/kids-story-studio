@@ -1,0 +1,11 @@
+{
+  "scene_id": "moonlit-meadow-01",
+  "title": "A light by the path",
+  "page_number": 1,
+  "characters": ["milo-fox", "pippa-owl"],
+  "setting": "A quiet meadow path at early evening, with one shallow puddle safely beside the path.",
+  "visual_anchors": ["rust-orange fur", "cream muzzle", "teal scarf", "cream-tipped tail", "lavender-gray feathers", "pale heart-shaped face", "round plum spectacles", "coral satchel"],
+  "prompt": "Warm storybook watercolor, soft pencil outlines, rounded silhouettes, gentle moonlit colors, no photorealism. Show Milo, a small childlike fox with rust-orange fur, a cream muzzle, a teal scarf, and a cream-tipped tail, noticing a tiny star-shaped reflection in the shallow puddle from the dry path. Beside him is Pippa, a small round owl with lavender-gray feathers, a pale heart-shaped face, round plum spectacles, and a coral satchel. Both look curious and calm. Keep the puddle shallow, leave generous open sky and blank lower margin for later typesetting, and include no lettering.",
+  "negative_prompt": "blue fur, red cape, black scarf, pointed ears, blue feathers, gold spectacles, green satchel, long pointed beak, deep water, danger, photorealism, text, watermark",
+  "page_format": "A4"
+}

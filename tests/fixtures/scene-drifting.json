@@ -1,0 +1,11 @@
+{
+  "scene_id": "fixture-drifting",
+  "title": "A continuity error",
+  "page_number": 2,
+  "characters": ["milo-fox", "unlisted-fairy"],
+  "setting": "A meadow path.",
+  "visual_anchors": ["cream muzzle"],
+  "prompt": "Milo has blue fur, a cream muzzle, and a red cape.",
+  "negative_prompt": "no text",
+  "page_format": "A4"
+}
