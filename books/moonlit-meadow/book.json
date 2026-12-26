@@ -1,0 +1,64 @@
+{
+  "book_id": "moonlit-meadow-goodnight",
+  "title": "The Star in the Meadow",
+  "subtitle": "A Moonlit Meadow Bedtime Story",
+  "author": "Kids Story Studio",
+  "language": "en",
+  "identifier": "urn:uuid:6e7ef339-22a6-4bb3-87e0-c46fbca06252",
+  "description": "On a quiet evening, Milo the fox and Pippa the owl follow a bright reflection to discover the first star of the night.",
+  "publisher": "Kids Story Studio",
+  "rights": "Copyright © 2026 Kids Story Studio. All rights reserved.",
+  "chapters": [
+    {
+      "id": "the-evening-glimmer",
+      "title": "The Evening Glimmer",
+      "characters": ["milo-fox", "pippa-owl"],
+      "paragraphs": [
+        "The meadow was growing quiet. The last sunshine rested on the tall grass, and the first cool breath of evening stirred Milo's teal scarf.",
+        "Milo, a small fox with rust-orange fur, walked along the dry path with his friend Pippa. The little owl's round plum spectacles caught a soft glimmer.",
+        "“Look,” said Milo. Beside the path, a shallow puddle held a tiny point of light. It shone like a star, right there on the ground."
+      ]
+    },
+    {
+      "id": "a-question-for-pippa",
+      "title": "A Question for Pippa",
+      "characters": ["milo-fox", "pippa-owl"],
+      "paragraphs": [
+        "Milo stayed on the path. He leaned just enough to see the puddle, while Pippa stood beside him with her coral satchel tucked close.",
+        "“Do you think a star fell down?” Milo asked.",
+        "Pippa looked up at the darkening sky, then down at the water. “Let's see what happens when we look from a little farther along the path,” she said."
+      ]
+    },
+    {
+      "id": "the-light-follows",
+      "title": "The Light Follows",
+      "characters": ["milo-fox", "pippa-owl"],
+      "paragraphs": [
+        "Together they walked a few steps on the dry path. The puddle grew smaller behind them. The little point of light seemed to move, too.",
+        "Milo stopped. Pippa stopped. They watched the sky brighten into evening blue.",
+        "“The light is following us,” Milo whispered. His tail gave a thoughtful swish, and its cream tip brushed the grass."
+      ]
+    },
+    {
+      "id": "up-above",
+      "title": "Up Above",
+      "characters": ["milo-fox", "pippa-owl"],
+      "paragraphs": [
+        "Pippa pointed one small wing toward the horizon. “There it is,” she said.",
+        "A first evening star shone above the meadow. Its light had rested in the puddle like a tiny picture. The star was not in the water at all; the water was reflecting the sky.",
+        "Milo looked from the star to the puddle, then back again. “The sky made a little mirror,” he said. Pippa smiled. “A very still little mirror.”"
+      ]
+    },
+    {
+      "id": "a-meadow-goodnight",
+      "title": "A Meadow Goodnight",
+      "characters": ["milo-fox", "pippa-owl"],
+      "paragraphs": [
+        "The friends settled in a dry grassy hollow beside the path. Above them, the first star kept watch in the wide, quiet sky.",
+        "Milo tucked his scarf close. Pippa rested her wings. The meadow hummed its soft evening song.",
+        "“Goodnight, little star,” said Milo.",
+        "And as the moon rose gently over the grass, two good friends listened to the night grow calm."
+      ]
+    }
+  ]
+}

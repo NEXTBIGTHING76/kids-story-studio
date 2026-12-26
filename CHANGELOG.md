@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add an ebook-creator skill with trend-inspired story directions and editorial guidance.
+- Add a dependency-free EPUB 3 builder, a complete five-chapter sample manuscript, and archive validation tests.
+
 ## 0.1.0 — 2026-12-26
 
 - Add shared model-agnostic AI rules and short free-tier workflow guidance.

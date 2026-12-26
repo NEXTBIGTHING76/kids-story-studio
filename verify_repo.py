@@ -39,6 +39,11 @@ REQUIRED_FILES = (
     "tests/fixtures/scene-valid.json",
     "tests/fixtures/scene-drifting.json",
     "tests/test_continuity.py",
+    "skills/ebook-creator/SKILL.md",
+    "books/moonlit-meadow/book.json",
+    "books/moonlit-meadow/the-star-in-the-meadow.epub",
+    "tools/build_epub.py",
+    "tests/test_epub.py",
 )
 MARKDOWN_LINK = re.compile(r"!?(?:\[[^\]]*\])\(([^)]+)\)")
 

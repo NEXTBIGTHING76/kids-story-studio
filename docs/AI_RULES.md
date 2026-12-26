@@ -16,6 +16,8 @@ These rules apply to every model and every contributor. Keep this file authorita
 - Make activity directions understandable without requiring a device, purchase, or unsafe materials. Offer accessible ways to participate and avoid assumptions about a child's family, ability, or resources.
 - Keep coloring art printable: bold, closed, uncluttered shapes; no gray shading, tiny detail, or essential text inside trim/bleed areas. Follow `layouts/PRINT_CHECKLIST.md`.
 - Separate story text from image direction. Do not ask an image model to render long text or rely on generated lettering; leave clear space for later typesetting.
+- For ebooks, preserve reading order, meaningful navigation, accurate metadata, and reflowable text; review the built EPUB in reader software before sharing.
+- Treat trend suggestions as brainstorms, not verified audience or sales data. Cite dated evidence when making a claim about current popularity.
 
 ## Model workflow and privacy
 

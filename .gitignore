@@ -14,7 +14,7 @@ venv/
 .idea/
 .vscode/
 
-# Generated page exports (keep source prompts and templates tracked)
+# Generated page and ebook exports (keep source prompts and manuscripts tracked)
 exports/
 build/
 dist/

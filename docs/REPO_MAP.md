@@ -19,6 +19,11 @@
 | [`tests/`](../tests/test_continuity.py) | Standard-library tests and valid/drifting scene fixtures. |
 | [`verify_repo.py`](../verify_repo.py) | Checks required files, local Markdown links, and schema JSON. |
 | [`pyproject.toml`](../pyproject.toml) | Project metadata and test configuration. |
+| [`skills/ebook-creator/SKILL.md`](../skills/ebook-creator/SKILL.md) | Reusable ebook creation, trend-idea, and editorial workflow. |
+| [`books/moonlit-meadow/book.json`](../books/moonlit-meadow/book.json) | Complete example manuscript and metadata for EPUB creation. |
+| [`books/moonlit-meadow/the-star-in-the-meadow.epub`](../books/moonlit-meadow/the-star-in-the-meadow.epub) | Built, reflowable sample bedtime ebook. |
+| [`tools/build_epub.py`](../tools/build_epub.py) | Builds a reflowable EPUB 3 from a validated JSON manuscript using Python's standard library. |
+| [`tests/test_epub.py`](../tests/test_epub.py) | EPUB build, archive structure, and invalid manuscript tests. |
 
 ## Typical flow
 
@@ -27,3 +32,4 @@
 3. Ask Claude to edit for voice and continuity without changing canon.
 4. Generate scene references in Gemini using the sample JSON shape and the same anchors.
 5. Lay out story or activity pages, then run both verifiers and inspect print margins.
+6. Use the ebook skill to edit a manuscript, build the EPUB, and test it in more than one reader.
